@@ -1,4 +1,29 @@
+# ========================
+# Dependencies
+# ========================
+node_modules
+client/node_modules
+server/node_modules
+
+# ========================
+# Build Outputs
+# ========================
+dist
+dist-ssr
+client/dist
+server/dist
+
+# ========================
+# Environment Variables
+# ========================
+.env
+.env.local
+.env.*.local
+server/.env
+
+# ========================
 # Logs
+# ========================
 logs
 *.log
 npm-debug.log*
@@ -7,12 +32,17 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-*.local
+# ========================
+# Database & Uploads
+# ========================
+server/data/*.db
+server/data/*.sqlite
+server/uploads/*
+!server/uploads/.gitkeep
 
-# Editor directories and files
+# ========================
+# Editor & OS Files
+# ========================
 .vscode/*
 !.vscode/extensions.json
 .idea
@@ -22,3 +52,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+Thumbs.db
+
+# ========================
+# Misc
+# ========================
+*.local
+bun.lockb
