@@ -2,7 +2,7 @@
 
 <img src="https://img.shields.io/badge/HealthTrack-Personal%20Health%20Platform-teal?style=for-the-badge&logo=heart&logoColor=white" alt="HealthTrack" />
 
-# 🏥 HealthTrack — Personal Health Tracker
+# 🏥 SynoVita - Personal Health Tracker
 
 **A comprehensive, full-stack personal health management platform built for patients, doctors, and administrators.**
 
